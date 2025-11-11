@@ -1,0 +1,45 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+*.log
+
+# Virtual env
+venv/
+.env/
+.envrc
+pip-log.txt
+pip-delete-this-directory.txt
+
+# === ROS ===
+build/
+install/
+log/
+*.launch.py~
+
+# ROS workspace settings
+.colcon/
+.colcon_install_layout
+setup.bash
+local_setup.*
+
+# === Qt / PyQt5 ===
+*.pro.user
+*.qrc~
+*.autosave
+
+# === VSCode or other IDE ===
+.vscode/
+.idea/
+*.swp
+
+# === System files ===
+.DS_Store
+Thumbs.db
+*.bak
+*.tmp
+*.orig
+
+# === Snap / Flatpak / Desktop files ===
+*.desktop~
